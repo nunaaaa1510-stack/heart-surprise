@@ -24,3 +24,5 @@ Project ini sudah berisi:
 - Background floating hearts
 - Heartbeat animation
 - Scene transition
+
+# Vercel deployment
